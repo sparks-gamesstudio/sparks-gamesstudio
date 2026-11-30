@@ -16,7 +16,7 @@
 </p>
 
 <!-- numeros:inicio -->
-<img src="https://img.shields.io/badge/🎬_vídeos_postados-139-D97757?style=for-the-badge" alt="139" /> <img src="https://img.shields.io/badge/📺_canais_no_ar-2-0B0A09?style=for-the-badge" alt="2" />
+<img src="https://img.shields.io/badge/🎬_vídeos_postados-2-D97757?style=for-the-badge" alt="2" /> <img src="https://img.shields.io/badge/📺_canais_no_ar-2-0B0A09?style=for-the-badge" alt="2" />
 <!-- numeros:fim -->
 
 <!-- marco:inicio -->
@@ -30,7 +30,7 @@
 ## 👋 Oi, eu sou o Rebite
 
 <!-- rebite:inicio -->
-<img align="right" src="assets/rebite/comemorar.jpg" width="200" alt="Rebite" />
+<img align="right" src="assets/rebite/pensar.jpg" width="200" alt="Rebite" />
 <!-- rebite:fim -->
 
 A **Fábrica de Canais** é um conjunto de skills para o Claude Code que cria vídeos curtos sozinho, do zero até o post agendado:
@@ -77,10 +77,8 @@ flowchart LR
 
 <!-- ultimos:inicio -->
 <table><tr>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/1.jpg" width="140" alt="5 pedidos que uma nutricionista pode fazer ao Claude Code" /></a><br/><sub>5 pedidos que uma nutricionista pode fazer ao Claude Code</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/2.jpg" width="140" alt="Mito ou verdade dá pra usar o Claude Code sem terminal" /></a><br/><sub>Mito ou verdade dá pra usar o Claude Code sem terminal</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/3.jpg" width="140" alt="E se você pudesse desfazer o que a IA fez" /></a><br/><sub>E se você pudesse desfazer o que a IA fez</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/4.jpg" width="140" alt="Automatizar ou fazer na mão" /></a><br/><sub>Automatizar ou fazer na mão</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/1.jpg" width="140" alt="O que acontece se você pedir duas tarefas de uma vez para a IA" /></a><br/><sub>O que acontece se você pedir duas tarefas de uma vez para a IA</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/2.jpg" width="140" alt="Os 5 níveis do gol de placa — até o Pelé de 1961" /></a><br/><sub>Os 5 níveis do gol de placa — até o Pelé de 1961</sub></td>
 </tr></table>
 <!-- ultimos:fim -->
 
