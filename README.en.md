@@ -16,7 +16,7 @@
 </p>
 
 <!-- numeros:inicio -->
-<img src="https://img.shields.io/badge/🎬_videos_posted-2-D97757?style=for-the-badge" alt="2" /> <img src="https://img.shields.io/badge/📺_channels_live-2-0B0A09?style=for-the-badge" alt="2" />
+<img src="https://img.shields.io/badge/🎬_videos_posted-6-D97757?style=for-the-badge" alt="6" /> <img src="https://img.shields.io/badge/📺_channels_live-2-0B0A09?style=for-the-badge" alt="2" />
 <!-- numeros:fim -->
 
 <!-- marco:inicio -->
@@ -79,8 +79,10 @@ flowchart LR
 
 <!-- ultimos:inicio -->
 <table><tr>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/1.jpg" width="140" alt="O que acontece se você pedir duas tarefas de uma vez para a IA" /></a><br/><sub>O que acontece se você pedir duas tarefas de uma vez para a IA</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/2.jpg" width="140" alt="Os 5 níveis do gol de placa — até o Pelé de 1961" /></a><br/><sub>Os 5 níveis do gol de placa — até o Pelé de 1961</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/1.jpg" width="140" alt="E se a IA te fizesse perguntas antes de sair fazendo" /></a><br/><sub>E se a IA te fizesse perguntas antes de sair fazendo</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/2.jpg" width="140" alt="O que acontece se você pedir duas tarefas de uma vez para a IA" /></a><br/><sub>O que acontece se você pedir duas tarefas de uma vez para a IA</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/3.jpg" width="140" alt="Os 5 jogadores com mais jogos pela Seleção Brasileira" /></a><br/><sub>Os 5 jogadores com mais jogos pela Seleção Brasileira</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/4.jpg" width="140" alt="Escolha difícil — Zico ou Sócrates em 1982" /></a><br/><sub>Escolha difícil — Zico ou Sócrates em 1982</sub></td>
 </tr></table>
 <!-- ultimos:fim -->
 
