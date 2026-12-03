@@ -16,7 +16,7 @@
 </p>
 
 <!-- numeros:inicio -->
-<img src="https://img.shields.io/badge/🎬_videos_posted-10-D97757?style=for-the-badge" alt="10" /> <img src="https://img.shields.io/badge/📺_channels_live-2-0B0A09?style=for-the-badge" alt="2" />
+<img src="https://img.shields.io/badge/🎬_videos_posted-13-D97757?style=for-the-badge" alt="13" /> <img src="https://img.shields.io/badge/📺_channels_live-2-0B0A09?style=for-the-badge" alt="2" />
 <!-- numeros:fim -->
 
 <!-- marco:inicio -->
@@ -30,7 +30,7 @@
 ## 👋 Hi, I'm Rebite
 
 <!-- rebite:inicio -->
-<img align="right" src="assets/rebite/acenar.jpg" width="200" alt="Rebite" />
+<img align="right" src="assets/rebite/joinha.jpg" width="200" alt="Rebite" />
 <!-- rebite:fim -->
 
 **Fábrica de Canais** (Portuguese for "Channel Factory") is a set of Claude Code skills that makes short videos on its own, from scratch to a scheduled post:
@@ -79,10 +79,10 @@ flowchart LR
 
 <!-- ultimos:inicio -->
 <table><tr>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/1.jpg" width="140" alt="O que acontece se você mandar a IA revisar a própria resposta" /></a><br/><sub>O que acontece se você mandar a IA revisar a própria resposta</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/2.jpg" width="140" alt="Mito ou verdade o Claude Code lê a pasta inteira sozinho" /></a><br/><sub>Mito ou verdade o Claude Code lê a pasta inteira sozinho</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/3.jpg" width="140" alt="E se a IA te fizesse perguntas antes de sair fazendo" /></a><br/><sub>E se a IA te fizesse perguntas antes de sair fazendo</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/4.jpg" width="140" alt="O que acontece se você pedir duas tarefas de uma vez para a IA" /></a><br/><sub>O que acontece se você pedir duas tarefas de uma vez para a IA</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/1.jpg" width="140" alt="Quanto custa errar o pedido para a IA" /></a><br/><sub>Quanto custa errar o pedido para a IA</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/2.jpg" width="140" alt="O que acontece se você mandar a IA revisar a própria resposta" /></a><br/><sub>O que acontece se você mandar a IA revisar a própria resposta</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/3.jpg" width="140" alt="Mito ou verdade o Claude Code lê a pasta inteira sozinho" /></a><br/><sub>Mito ou verdade o Claude Code lê a pasta inteira sozinho</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/4.jpg" width="140" alt="E se a IA te fizesse perguntas antes de sair fazendo" /></a><br/><sub>E se a IA te fizesse perguntas antes de sair fazendo</sub></td>
 </tr></table>
 <!-- ultimos:fim -->
 
