@@ -16,7 +16,7 @@
 </p>
 
 <!-- numeros:inicio -->
-<img src="https://img.shields.io/badge/🎬_videos_posted-49-D97757?style=for-the-badge" alt="49" /> <img src="https://img.shields.io/badge/📺_channels_live-2-0B0A09?style=for-the-badge" alt="2" />
+<img src="https://img.shields.io/badge/🎬_videos_posted-50-D97757?style=for-the-badge" alt="50" /> <img src="https://img.shields.io/badge/📺_channels_live-2-0B0A09?style=for-the-badge" alt="2" />
 <!-- numeros:fim -->
 
 <!-- marco:inicio -->
@@ -82,7 +82,7 @@ flowchart LR
 <td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/1.jpg" width="140" alt="5 pedidos que um advogado pode fazer ao Claude Code" /></a><br/><sub>5 pedidos que um advogado pode fazer ao Claude Code</sub></td>
 <td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/2.jpg" width="140" alt="Montar a planilha na mão ou pedir para a IA" /></a><br/><sub>Montar a planilha na mão ou pedir para a IA</sub></td>
 <td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/3.jpg" width="140" alt="O que acontece se você pedir deixa bonito para a IA" /></a><br/><sub>O que acontece se você pedir deixa bonito para a IA</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/4.jpg" width="140" alt="Quanto custou o Kaká para o Real Madrid em 2009" /></a><br/><sub>Quanto custou o Kaká para o Real Madrid em 2009</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/4.jpg" width="140" alt="O que acontece com seu corpo numa prorrogação de 120 minutos" /></a><br/><sub>O que acontece com seu corpo numa prorrogação de 120 minutos</sub></td>
 </tr></table>
 <!-- ultimos:fim -->
 
