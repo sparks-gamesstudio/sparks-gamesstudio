@@ -16,7 +16,7 @@
 </p>
 
 <!-- numeros:inicio -->
-<img src="https://img.shields.io/badge/🎬_videos_posted-51-D97757?style=for-the-badge" alt="51" /> <img src="https://img.shields.io/badge/📺_channels_live-2-0B0A09?style=for-the-badge" alt="2" />
+<img src="https://img.shields.io/badge/🎬_videos_posted-52-D97757?style=for-the-badge" alt="52" /> <img src="https://img.shields.io/badge/📺_channels_live-2-0B0A09?style=for-the-badge" alt="2" />
 <!-- numeros:fim -->
 
 <!-- marco:inicio -->
@@ -30,7 +30,7 @@
 ## 👋 Hi, I'm Rebite
 
 <!-- rebite:inicio -->
-<img align="right" src="assets/rebite/pensar.jpg" width="200" alt="Rebite" />
+<img align="right" src="assets/rebite/acenar.jpg" width="200" alt="Rebite" />
 <!-- rebite:fim -->
 
 **Fábrica de Canais** (Portuguese for "Channel Factory") is a set of Claude Code skills that makes short videos on its own, from scratch to a scheduled post:
@@ -81,8 +81,8 @@ flowchart LR
 <table><tr>
 <td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/1.jpg" width="140" alt="5 pedidos que um advogado pode fazer ao Claude Code" /></a><br/><sub>5 pedidos que um advogado pode fazer ao Claude Code</sub></td>
 <td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/2.jpg" width="140" alt="Montar a planilha na mão ou pedir para a IA" /></a><br/><sub>Montar a planilha na mão ou pedir para a IA</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/3.jpg" width="140" alt="O que acontece se você pedir deixa bonito para a IA" /></a><br/><sub>O que acontece se você pedir deixa bonito para a IA</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/4.jpg" width="140" alt="O que acontece com seu corpo numa prorrogação de 120 minutos" /></a><br/><sub>O que acontece com seu corpo numa prorrogação de 120 minutos</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/3.jpg" width="140" alt="Os 5 maiores artilheiros da história do Maracanã" /></a><br/><sub>Os 5 maiores artilheiros da história do Maracanã</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/4.jpg" width="140" alt="O que acontece se você pedir deixa bonito para a IA" /></a><br/><sub>O que acontece se você pedir deixa bonito para a IA</sub></td>
 </tr></table>
 <!-- ultimos:fim -->
 
