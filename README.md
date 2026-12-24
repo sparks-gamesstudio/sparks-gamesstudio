@@ -16,7 +16,7 @@
 </p>
 
 <!-- numeros:inicio -->
-<img src="https://img.shields.io/badge/🎬_vídeos_postados-52-D97757?style=for-the-badge" alt="52" /> <img src="https://img.shields.io/badge/📺_canais_no_ar-2-0B0A09?style=for-the-badge" alt="2" />
+<img src="https://img.shields.io/badge/🎬_vídeos_postados-53-D97757?style=for-the-badge" alt="53" /> <img src="https://img.shields.io/badge/📺_canais_no_ar-2-0B0A09?style=for-the-badge" alt="2" />
 <!-- numeros:fim -->
 
 <!-- marco:inicio -->
@@ -30,7 +30,7 @@
 ## 👋 Oi, eu sou o Rebite
 
 <!-- rebite:inicio -->
-<img align="right" src="assets/rebite/acenar.jpg" width="200" alt="Rebite" />
+<img align="right" src="assets/rebite/joinha.jpg" width="200" alt="Rebite" />
 <!-- rebite:fim -->
 
 A **Fábrica de Canais** é um conjunto de skills para o Claude Code que cria vídeos curtos sozinho, do zero até o post agendado:
@@ -79,8 +79,8 @@ flowchart LR
 <table><tr>
 <td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/1.jpg" width="140" alt="5 pedidos que um advogado pode fazer ao Claude Code" /></a><br/><sub>5 pedidos que um advogado pode fazer ao Claude Code</sub></td>
 <td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/2.jpg" width="140" alt="Montar a planilha na mão ou pedir para a IA" /></a><br/><sub>Montar a planilha na mão ou pedir para a IA</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/3.jpg" width="140" alt="Os 5 maiores artilheiros da história do Maracanã" /></a><br/><sub>Os 5 maiores artilheiros da história do Maracanã</sub></td>
-<td align="center" width="25%"><a href="https://instagram.com/afabricadecanais"><img src="assets/ultimos/4.jpg" width="140" alt="O que acontece se você pedir deixa bonito para a IA" /></a><br/><sub>O que acontece se você pedir deixa bonito para a IA</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/3.jpg" width="140" alt="Escolha difícil — Taffarel de 1994 ou Marcos de 2002" /></a><br/><sub>Escolha difícil — Taffarel de 1994 ou Marcos de 2002</sub></td>
+<td align="center" width="25%"><a href="https://instagram.com/boleiro3d"><img src="assets/ultimos/4.jpg" width="140" alt="Os 5 maiores artilheiros da história do Maracanã" /></a><br/><sub>Os 5 maiores artilheiros da história do Maracanã</sub></td>
 </tr></table>
 <!-- ultimos:fim -->
 
